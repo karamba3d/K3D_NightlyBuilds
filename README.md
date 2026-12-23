@@ -12,11 +12,11 @@ Best regards,
 your Karamba3D team
 
 
-## Download WIP Versions
+## Download Karamba3D Versions
 
 The latest build is [here](https://github.com/karamba3d/Karamba3D_NightlyBuilds/releases). 
 
-## Online WIP Manual
+## Online Manual
 
 The WIP manual can be found [here](https://karamba3d.gitbook.io/english-ying-wen/new-in-karamba3d-3.0.0-wip). 
     
